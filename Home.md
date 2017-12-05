@@ -19,7 +19,7 @@ I.Tổ chức nhóm:
 	Nguyễn Hoài Thanh
 	Nguyễn Quang Lâm
 	Nguyễn Hồng Phúc
-	Nguyễn.V.Trí
+	Phạm Minh Trí
 	Võ Thành Đạt
  
 
@@ -38,12 +38,12 @@ III.Chi tiết nhiệm vụ:
       2.Phỏng vấn:
 	Phụ trách: Thành Đạt
 	Xin phép người để được quay
-	Kịch bản( hỏi và gợi ý trả lời cho người bị phỏng vấn nếu ng bị phổng vấn chưa chuẩn bị )
+	Kịch bản (hỏi và gợi ý trả lời cho người bị phỏng vấn nếu ng bị phổng vấn chưa chuẩn bị )
    3. Tạo video giới thiệu nhóm:
 	Phụ trách: Hồng Phúc
 	Tìm File âm thanh hình ảnh cho video
-4.Làm Báo cáo, Power point:
-	Phụ trách: V.Thành Ty
+4.Làm Báo cáo, Powerpoint:
+	Phụ trách: Võ Thành Ty
       5.Hoàn thành chỉnh sửa:
 	Phụ trách: Trí
        6. Thuyết trình,trình bày đồ án:
